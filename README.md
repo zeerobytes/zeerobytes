@@ -24,5 +24,5 @@ Estudiante de Bachillerato de Investigación en Soria y futuro estudiante de Dob
 | `rsa-on-lora` | Investigación en curso sobre criptografía aplicada y enlaces IoT | Repositorio privado |
 
 ## Contacto
-[![zeerobytes](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/zeerobytes) GitHub
-[![zeerobytes](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/zeerobytes) Reddit
+- [![zeerobytes](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/zeerobytes) GitHub
+- [![zeerobytes](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/zeerobytes) Reddit
