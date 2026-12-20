@@ -1,7 +1,6 @@
 # Hola, soy Paulinho Malta Romero! 👋
 
-Sistemas Linux · Python · Criptografía aplicada y hardware  
-📍 Soria, España
+📍 Soria, España · Sistemas Linux · Python · Criptografía aplicada y hardware  
 
 ## Sobre mí
 Estudiante de Bachillerato de Investigación en Soria y futuro estudiante de Doble Grado en Ingeniería Informática y Matemáticas. Trabajo en entornos reproducibles en Linux, automatización, prototipado con hardware y pruebas de seguridad.
@@ -23,11 +22,6 @@ Estudiante de Bachillerato de Investigación en Soria y futuro estudiante de Dob
 | :--- | :--- | :--- |
 | `rpi-workspace` | Prácticas de Python, aritmética modular y flujos Git en Raspberry Pi | Público |
 | `rsa-on-lora` | Investigación en curso sobre criptografía aplicada y enlaces IoT | Repositorio privado |
-
-## GitHub stats
-![](https://github-readme-stats.shion.dev/api?username=zeerobytes&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com/?user=zeerobytes&theme=dark&hide_border=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=zeerobytes&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## Contacto
 - GitHub [![zeerobytes](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/zeerobytes)
